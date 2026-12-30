@@ -1,6 +1,6 @@
 # Evidence References
 
-**Primary empirical observations supporting the claims in the [case study](case-study-taller-shell/)**
+**Primary empirical observations supporting the claims in the [case study](../case-study-taller-shell/)**
 
 This appendix does not reproduce full documents. It identifies the specific instances where the escalation dynamics described in the white paper were observed and measured.
 

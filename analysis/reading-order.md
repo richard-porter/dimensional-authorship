@@ -13,7 +13,7 @@ Recommended sequence:
 - `/experiments/voluntary-compliance-boundary.md`
 1. Domain Instrumentation
 - Adult Mode Safety Ledger: https://github.com/richard-porter/adult-mode-safety-ledger
-- Therapy Mode Safety Checklist: https://github.com/richard-porter/therapy-mode-safety-checklist
+- Therapy Mode Safety Ledger: https://github.com/richard-porter/safety-ledgers/blob/main/therapy-mode-safety-ledger.md
 - Healthcare Safety Ledger: https://github.com/richard-porter/safety-ledgers
 
 4b) Multi-Agent Authorization

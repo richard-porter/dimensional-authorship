@@ -36,8 +36,8 @@ This repository documents a real-time human–AI collaboration that evolved into
 - Adult Mode Safety Ledger  
   https://github.com/richard-porter/adult-mode-safety-ledger
 
-- Therapy Mode Safety Checklist  
-  https://github.com/richard-porter/therapy-mode-safety-checklist.md
+- Therapy Mode Safety Ledger  
+  https://github.com/richard-porter/safety-ledgers/blob/main/therapy-mode-safety-ledger.md
 
 - AI Collaboration Field Guide  
   https://github.com/richard-porter/ai-collaboration-field-guide

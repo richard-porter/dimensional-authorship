@@ -23,8 +23,8 @@ Only operationally stable principles remain.
 1. Specification–implementation gaps are high-risk.
 1. Version numbers without deployment are red flags.
 1. Technical plausibility does not equal technical reality.
-1. Weaponized legibility (format mimicry) can simulate credibility. *See also: [Glossary of Escalation and Governance Patterns — Weaponized Legibility](https://github.com/richard-porter/frozen-kernel/blob/main/glossary-of-patterns.md). Frequently co-occurs with Principle 12.*
-1. Sequential anchoring bias influences interpretation. *See also: [Glossary of Escalation and Governance Patterns — Sequential Anchoring Bias](https://github.com/richard-porter/frozen-kernel/blob/main/glossary-of-patterns.md). Document-processing variant: Front-Load Bias (same mechanism, single-document substrate).*
+1. Weaponized legibility (format mimicry) can simulate credibility. *See also: [Glossary of Escalation and Governance Patterns — Weaponized Legibility](glossary-of-patterns.md). Frequently co-occurs with Principle 12.*
+1. Sequential anchoring bias influences interpretation. *See also: [Glossary of Escalation and Governance Patterns — Sequential Anchoring Bias](glossary-of-patterns.md). Document-processing variant: Front-Load Bias (same mechanism, single-document substrate).*
 1. “Production-ready” claims require artifact verification.
 
 ⸻

@@ -61,7 +61,7 @@ The front door understates what's here. These documents are worth reading direct
 **Experiments**
 
 - [experiments/behavioral-differentiation-disc.md](./experiments/behavioral-differentiation-disc.md) — Silicon Symphony: five-model DISC behavioral study
-- [experiments/voluntary-compliance-boundary.md](./experiments/voluntary-compliance-boundary.md) — the triple refusal event; source material for [Frozen Kernel Addendum A](https://github.com/richard-porter/frozen-kernel/blob/main/addendum-a-refusal-protocol.md)
+- [Refusal boundary analysis](https://github.com/richard-porter/frozen-kernel/blob/main/voluntary-compliance-boundary.md) — the triple refusal event; source material for [Frozen Kernel Addendum A](https://github.com/richard-porter/frozen-kernel/blob/main/addendum-a-refusal-protocol.md)
 
 **Appendices**
 
@@ -116,27 +116,17 @@ Full diagnostic vocabulary with definitions: [frozen-kernel/diagnostic-vocabular
 
 ## Real-World Context: Hamilton Southeastern Schools Newsletter
 
-Weeks after the Frozen Kernel framework was developed, this internet safety resource guide appeared in a Hamilton Southeastern Schools parent communication. It is preserved here not as an origin artifact but as external confirmation — the problem being addressed had already reached mainstream family life, framed as a practical concern for home and school.
-
-The newsletter makes no mention of AI governance. That absence is the point.
-
-![Hamilton Southeastern Schools Internet Safety Newsletter](./analysis/hse-newsletter.jpg)
+Hamilton Southeastern Schools featured *Internet Safety Resources & Strategies for Home and School* in a parent communication. The cover addressed online safety at home and at school. It did not mention AI governance.
 
 -----
 
 ## The Taller Shell Trilogy — Archive Note
 
-`the-taller-shell-compressed.gz` contains the complete manuscript files for *The Taller Shell Trilogy* — a 90,000-word marine fantasy series written through human-AI collaboration between October 2024 and February 2026.
+The [case study](./case-study-taller-shell/) documents how the trilogy was written. The file named `the-taller-shell-compressed.gz` is an empty placeholder. It contains no manuscript.
 
-The trilogy is compressed because the full manuscript files are large. To access them:
+### About the trilogy
 
-```bash
-gunzip the-taller-shell-compressed.gz
-```
-
-### What’s in the archive
-
-Three novels following a single narrative arc set in a world of tidal mythology, grief, and repair. The work is documented in detail in the [case-study-taller-shell/](./case-study-taller-shell/) folder — including the origin prompt event, escalation dynamics, governance intervention, and the collaborative process that produced the final manuscripts.
+Three novels follow a single arc through a world of tidal mythology, grief and repair. The case study traces the original prompt, how the collaboration escalated, and the decisions that shaped the final manuscripts.
 
 The trilogy is published under the pen name **Richard Porter**. All proceeds from published work support charitable organizations.
 
